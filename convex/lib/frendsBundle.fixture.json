@@ -1,0 +1,117 @@
+{
+  "LinkedTasks": {
+    "5d0c1a6e-2b7a-4c3d-9e1f-0a1b2c3d4e01": [
+      {
+        "Id": "task-sample-1",
+        "PackageId": "Sample.Tasks",
+        "PackageVersion": "1.0.0",
+        "Name": "Sample task",
+        "FrameworkIdentifier": "net8.0"
+      }
+    ]
+  },
+  "LinkedSubProcess": {
+    "5d0c1a6e-2b7a-4c3d-9e1f-0a1b2c3d4e01": [
+      {
+        "SubProcessName": "Sample Items Helper",
+        "SubProcessGuid": "5d0c1a6e-2b7a-4c3d-9e1f-0a1b2c3d4e02",
+        "ManualTriggersJson": "[]"
+      }
+    ]
+  },
+  "Version": "Acc41",
+  "Processes": [
+    {
+      "Name": "Sample Items API",
+      "Modified": "2026-11-20T10:00:00",
+      "Modifier": "sample-author",
+      "TagString": "sample; api",
+      "Tags": [
+        "sample",
+        "api"
+      ],
+      "Description": "Synthetic sample process that lists items. Not a real Frends process.",
+      "Version": 3,
+      "UniqueIdentifier": "5d0c1a6e-2b7a-4c3d-9e1f-0a1b2c3d4e01",
+      "GraphJson": "",
+      "Bpmn": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bpmn2:definitions xmlns:bpmn2=\"http://www.omg.org/spec/BPMN/20100524/MODEL\" id=\"Definitions_1\" targetNamespace=\"https://example.com/bpmn\">\n  <bpmn2:process id=\"Process_1\" name=\"Sample Items API\" isExecutable=\"true\">\n    <bpmn2:startEvent id=\"StartEvent_1\" name=\"HTTP API trigger\" />\n    <bpmn2:scriptTask id=\"Expression_1\" name=\"Prepare items\" />\n    <bpmn2:task id=\"ServiceTask_1\" name=\"Fetch items\" />\n    <bpmn2:endEvent id=\"EndEvent_1\" name=\"Return items\" />\n    <bpmn2:sequenceFlow id=\"SequenceFlow_1\" name=\"Has items\" sourceRef=\"ServiceTask_1\" targetRef=\"ScriptTask_1\" />\n    <bpmn2:scriptTask id=\"ScriptTask_1\" name=\"De-duplicate\" />\n  </bpmn2:process>\n</bpmn2:definitions>\n",
+      "ElementParameters": "[{\"Id\":\"StartEvent_1\",\"Type\":0,\"Parameters\":{\"routeTemplate\":\"api/v1/sample/items\",\"httpMethod\":\"GET\",\"basePath\":\"/api/v1/sample\",\"openApiDocument\":\"openapi: 3.0.1\\ninfo:\\n  title: Sample Items API\\n  version: 1.0.0\\npaths:\\n  /items:\\n    get:\\n      summary: List items\\n      responses:\\n        '200':\\n          description: OK\\n\"},\"SelectedTypeId\":\"HttpApiTrigger\",\"PromoteResultAs\":\"\",\"Name\":\"HTTP API trigger\",\"Description\":\"\",\"IsDefault\":true,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"Expression_1\",\"Type\":12,\"Parameters\":{\"variableExpression\":\"#Items = new List<object>();\"},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"Prepare items\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"ServiceTask_1\",\"Type\":1,\"Parameters\":{\"input\":{\"Url\":\"https://example.com/api/items\",\"Method\":\"GET\"}},\"SelectedTypeId\":\"8f1c2d3e-4a5b-4c6d-8e7f-9a0b1c2d3e4f\",\"PromoteResultAs\":\"\",\"Name\":\"Fetch items\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"EndEvent_1\",\"Type\":5,\"Parameters\":{\"httpStatusCode\":200},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"Return items\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"SequenceFlow_1\",\"Type\":4,\"Parameters\":{\"expression\":\"#Items.Count > 0\"},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"Has items\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"ScriptTask_1\",\"Type\":null,\"Parameters\":{\"variableExpression\":\"#Items = #Items.Distinct();\"},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"De-duplicate\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"Legacy_1\",\"Type\":99,\"Parameters\":{\"note\":\"synthetic legacy step\"},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"Legacy step\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false}]",
+      "ManualTriggerJson": "[]",
+      "IsSubprocess": false,
+      "TriggersJson": "[{\"$type\":\"HttpApiTrigger\",\"config\":{\"routeTemplate\":\"api/v1/sample/items\",\"httpMethod\":\"GET\",\"basePath\":\"/api/v1/sample\",\"openApiDocument\":\"openapi: 3.0.1\\ninfo:\\n  title: Sample Items API\\n  version: 1.0.0\\npaths:\\n  /items:\\n    get:\\n      summary: List items\\n      responses:\\n        '200':\\n          description: OK\\n\"},\"name\":\"HTTP API trigger\",\"id\":\"StartEvent_1\",\"shouldNotLogParameters\":false}]",
+      "AssemblyName": "Sample.Items",
+      "PackageId": "Sample.Items",
+      "PackageVersion": "1.0.0",
+      "UsedTasksJson": "[]",
+      "UsedSubprocessesJson": "{}",
+      "ProcessExecutionVersion": "1",
+      "FrendsVersion": "4.0.0",
+      "TargetFramework": "net8.0",
+      "RequiredEnvironmentVariables": [
+        "SAMPLE_API_BASE"
+      ],
+      "PromotedResultVariablesJson": "[]",
+      "MajorVersion": 1,
+      "MinorVersion": 0,
+      "IsForMonitoringRule": false
+    },
+    {
+      "Name": "Sample Items Helper",
+      "Modified": "2026-11-20T10:05:00",
+      "Modifier": "sample-author",
+      "TagString": "",
+      "Tags": [],
+      "Description": "Synthetic helper subprocess. It has no trigger.",
+      "Version": 1,
+      "UniqueIdentifier": "5d0c1a6e-2b7a-4c3d-9e1f-0a1b2c3d4e02",
+      "GraphJson": "",
+      "Bpmn": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bpmn2:definitions xmlns:bpmn2=\"http://www.omg.org/spec/BPMN/20100524/MODEL\" id=\"Definitions_2\">\n  <bpmn2:process id=\"Process_2\" name=\"Sample Items Helper\" isExecutable=\"true\">\n    <bpmn2:startEvent id=\"SubProcessStart_2\" name=\"Sub process start\" />\n    <bpmn2:task id=\"ServiceTask_2\" name=\"Read helper data\" />\n    <bpmn2:endEvent id=\"EndEvent_2\" name=\"Return helper result\" />\n  </bpmn2:process>\n</bpmn2:definitions>\n",
+      "ElementParameters": "[{\"Id\":\"SubProcessStart_2\",\"Type\":13,\"Parameters\":{},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"Sub process start\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"ServiceTask_2\",\"Type\":1,\"Parameters\":{\"input\":{\"Url\":\"https://example.org/sample/helper\",\"Method\":\"POST\"}},\"SelectedTypeId\":\"8f1c2d3e-4a5b-4c6d-8e7f-9a0b1c2d3e4f\",\"PromoteResultAs\":\"\",\"Name\":\"Read helper data\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false},{\"Id\":\"EndEvent_2\",\"Type\":5,\"Parameters\":{\"httpStatusCode\":200},\"SelectedTypeId\":null,\"PromoteResultAs\":\"\",\"Name\":\"Return helper result\",\"Description\":\"\",\"IsDefault\":false,\"ShouldRetry\":false,\"MaxRetryCount\":0,\"ShouldNotLogResult\":false}]",
+      "ManualTriggerJson": "[]",
+      "IsSubprocess": true,
+      "TriggersJson": "[]",
+      "AssemblyName": "Sample.Items.Helper",
+      "PackageId": "Sample.Items.Helper",
+      "PackageVersion": "1.0.0",
+      "UsedTasksJson": "[]",
+      "UsedSubprocessesJson": "{}",
+      "ProcessExecutionVersion": "1",
+      "FrendsVersion": "4.0.0",
+      "TargetFramework": "net8.0",
+      "RequiredEnvironmentVariables": [],
+      "PromotedResultVariablesJson": "[]",
+      "MajorVersion": 1,
+      "MinorVersion": 0,
+      "IsForMonitoringRule": false
+    },
+    {
+      "Name": "Broken Sample",
+      "Modified": "2026-11-20T10:10:00",
+      "Modifier": "sample-author",
+      "TagString": "",
+      "Tags": [],
+      "Description": "Synthetic process whose ElementParameters cannot be read.",
+      "Version": 1,
+      "UniqueIdentifier": "5d0c1a6e-2b7a-4c3d-9e1f-0a1b2c3d4e03",
+      "GraphJson": "",
+      "Bpmn": "<bpmn2:definitions xmlns:bpmn2=\"http://www.omg.org/spec/BPMN/20100524/MODEL\" id=\"Definitions_3\" />",
+      "ElementParameters": "[{\"Id\": \"Broken_1\", \"Type\": 1",
+      "ManualTriggerJson": "[]",
+      "IsSubprocess": false,
+      "TriggersJson": "[]",
+      "AssemblyName": null,
+      "PackageId": null,
+      "PackageVersion": null,
+      "UsedTasksJson": "[]",
+      "UsedSubprocessesJson": "{}",
+      "ProcessExecutionVersion": null,
+      "FrendsVersion": null,
+      "TargetFramework": null,
+      "RequiredEnvironmentVariables": [],
+      "PromotedResultVariablesJson": "[]",
+      "MajorVersion": 0,
+      "MinorVersion": 1,
+      "IsForMonitoringRule": false
+    }
+  ]
+}

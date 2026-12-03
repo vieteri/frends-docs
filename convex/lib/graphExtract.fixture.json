@@ -1,0 +1,150 @@
+{
+  "name": "Sample Orders Sync",
+  "description": "Synthetic fixture for the dependency graph extractor. No real systems.",
+  "uniqueIdentifier": "7A1F0C2E-3B4D-4E5F-8A6B-1C2D3E4F5A6B",
+  "isSubprocess": false,
+  "version": 4,
+  "bpmn": "<bpmn:definitions xmlns:bpmn=\"http://www.omg.org/spec/BPMN/20100524/MODEL\"></bpmn:definitions>",
+  "elementParameters": [
+    {
+      "id": "start-manual",
+      "type": "Start",
+      "name": "Manual start",
+      "selectedTypeId": "ManualTrigger",
+      "parameters": {}
+    },
+    {
+      "id": "start-schedule",
+      "type": "Start",
+      "name": "Nightly",
+      "selectedTypeId": "ScheduleTrigger",
+      "parameters": {
+        "startTime": "00:10",
+        "cycleType": "Daily",
+        "repeatDelay": 1
+      }
+    },
+    {
+      "id": "start-httpapi",
+      "type": "Start",
+      "name": "Items API",
+      "selectedTypeId": "HttpApiTrigger",
+      "parameters": {
+        "routeTemplate": "api/sample/v1/items",
+        "httpMethod": "POST",
+        "basePath": "/api/sample/v1"
+      }
+    },
+    {
+      "id": "start-http",
+      "type": "Start",
+      "name": "Catch-all proxy",
+      "selectedTypeId": "HttpTrigger",
+      "parameters": {
+        "routeTemplate": { "mode": "text", "value": "proxy/v1/x/{*path}" },
+        "httpMethod": { "mode": "text", "value": "ANY" }
+      }
+    },
+    {
+      "id": "task-get-workspace",
+      "type": "Task",
+      "name": "Get workspace",
+      "selectedTypeId": "/ProcessTask/0b9c8d7e-1111-4222-8333-444455556666/v4",
+      "parameters": {
+        "input": {
+          "Url": { "mode": "csharp", "value": "#env.Api_A.Url + @\"/workspaces/\" + #env.Proc_1.workspaceID" },
+          "Method": { "mode": "text", "value": "get" }
+        },
+        "options": {
+          "authToken": { "mode": "text", "value": "Bearer #env.Api_A.Token" },
+          "note": { "mode": "text", "value": "OPTION-SENTINEL-DO-NOT-COPY" }
+        }
+      }
+    },
+    {
+      "id": "task-send-partner",
+      "type": "Task",
+      "name": "Send order to partner",
+      "selectedTypeId": "/ProcessTask/1d2e3f4a-2222-4333-8444-555566667777/v4",
+      "parameters": {
+        "input": {
+          "Url": { "mode": "text", "value": "https://Api.Partner.Example.test:8443/v2/orders?key={{#env.Partner.Key}}" },
+          "Method": { "mode": "text", "value": "POST" }
+        }
+      }
+    },
+    {
+      "id": "task-fetch-variable",
+      "type": "Task",
+      "name": "Fetch from variable",
+      "selectedTypeId": "/ProcessTask/2e3f4a5b-3333-4444-8555-666677778888/v4",
+      "parameters": {
+        "input": {
+          "Url": { "mode": "csharp", "value": "#var.uri" },
+          "Method": { "mode": "csharp", "value": "#var.verb" }
+        }
+      }
+    },
+    {
+      "id": "task-upload-sftp",
+      "type": "Task",
+      "name": "Upload file",
+      "selectedTypeId": "/ProcessTask/3f4a5b6c-4444-4555-8666-777788889999/v4",
+      "parameters": {
+        "connection": {
+          "Address": { "mode": "csharp", "value": "#env.Files_Store.Host" },
+          "Port": { "mode": "text", "value": 22 },
+          "Password": { "mode": "text", "value": "CONNECTION-SENTINEL-DO-NOT-COPY #env.Files_Store.Password" }
+        },
+        "options": {
+          "passphrase": { "mode": "text", "value": "OPTION-SENTINEL-DO-NOT-COPY #env.Files_Store.Passphrase" }
+        }
+      }
+    },
+    {
+      "id": "call-invoice",
+      "type": "CallActivity",
+      "name": "Calculate invoice",
+      "selectedTypeId": "3C4D5E6F-AAAA-4BBB-8CCC-DDDDEEEEFFFF",
+      "parameters": {}
+    },
+    {
+      "id": "call-invoice-old",
+      "type": "CallActivity",
+      "name": "Invoice calc (old)",
+      "selectedTypeId": "3C4D5E6F-AAAA-4BBB-8CCC-DDDDEEEEFFFF",
+      "parameters": {}
+    },
+    {
+      "id": "error-handler",
+      "type": "GlobalErrorHandler",
+      "name": "Global error handler",
+      "selectedTypeId": "9F8E7D6C-1111-4222-8333-444455556666",
+      "parameters": {}
+    },
+    {
+      "id": "smoke",
+      "type": "TestTask",
+      "name": "Smoke test",
+      "selectedTypeId": "/ProcessTask/4a5b6c7d-5555-4666-8777-888899990000/v4",
+      "parameters": {
+        "input": {
+          "Url": { "mode": "text", "value": "https://test-only.example.test/ping" },
+          "Method": { "mode": "text", "value": "GET" }
+        },
+        "connection": {
+          "Address": { "mode": "csharp", "value": "#env.Api_A.Url" }
+        }
+      }
+    },
+    {
+      "id": "compute",
+      "type": "Expression",
+      "name": "Build payload",
+      "selectedTypeId": "Expression",
+      "parameters": {
+        "expression": { "mode": "csharp", "value": "#var.payload" }
+      }
+    }
+  ]
+}

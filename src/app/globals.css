@@ -1,0 +1,269 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Process Notation — Frends Docs visual world.
+ * The app is drawn in BPMN, the notation its users build in: a dotted process canvas,
+ * task boxes with a 1.5px stroke, sequence flows in flow blue, gateway diamonds for state.
+ * Every colour is an RGB triple so Tailwind can apply alpha (see tailwind.config.js).
+ */
+@layer base {
+  :root {
+    --canvas: 247 249 251;
+    --canvas-dot: 214 221 230;
+    --surface: 255 255 255;
+    --panel: 238 242 246;
+    --ink: 27 36 48;
+    --ink-2: 74 85 101;
+    --ink-3: 102 113 131;
+    --line: 27 36 48;
+    --hairline: 216 223 231;
+    --flow: 42 98 214;
+    --flow-soft: 238 243 254;
+    --on-flow: 255 255 255;
+    --gateway: 242 179 61;
+    --gateway-soft: 253 243 222;
+    --ok: 22 112 74;
+    --ok-soft: 232 246 239;
+    --err: 182 51 51;
+    --err-soft: 252 238 238;
+    color-scheme: light;
+  }
+
+  .dark {
+    --canvas: 14 19 26;
+    --canvas-dot: 31 40 52;
+    --surface: 21 28 37;
+    --panel: 17 24 33;
+    --ink: 230 235 242;
+    --ink-2: 169 180 194;
+    --ink-3: 133 146 163;
+    --line: 201 211 223;
+    --hairline: 41 52 66;
+    --flow: 127 164 255;
+    --flow-soft: 29 41 66;
+    --on-flow: 14 19 26;
+    --gateway: 242 179 61;
+    --gateway-soft: 58 45 20;
+    --ok: 69 192 138;
+    --ok-soft: 19 48 36;
+    --err: 240 117 117;
+    --err-soft: 60 25 28;
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    font-size: 0.9375rem;
+    line-height: 1.5rem;
+    /* The process editor's canvas: a quiet dot grid the diagrams sit on. */
+    background-image: radial-gradient(rgb(var(--canvas-dot)) 1px, transparent 1.2px);
+    background-size: 20px 20px;
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgb(var(--flow) / 0.22);
+    color: rgb(var(--ink));
+  }
+
+  input,
+  textarea {
+    caret-color: rgb(var(--flow));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--flow));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    letter-spacing: -0.015em;
+  }
+
+  /* Finnish compound words must break rather than overflow narrow columns. */
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  li,
+  td,
+  th,
+  dd {
+    overflow-wrap: break-word;
+  }
+  :lang(fi) h1,
+  :lang(fi) h2,
+  :lang(fi) h3,
+  :lang(fi) p,
+  :lang(fi) li,
+  :lang(fi) td,
+  :lang(fi) dd {
+    hyphens: auto;
+  }
+
+  code,
+  kbd,
+  samp,
+  pre,
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'zero' 1;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--hairline)) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: rgb(var(--hairline));
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: padding-box;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgb(var(--ink-3));
+    border: 3px solid transparent;
+    background-clip: padding-box;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Form controls: one vocabulary everywhere. */
+  .field-input {
+    @apply block w-full rounded-control border-stroke border-hairline bg-surface px-3 py-2 text-base text-ink shadow-none transition-colors duration-150 placeholder:text-ink-3 hover:border-ink-3 focus:border-flow focus:outline-none focus:ring-2 focus:ring-flow/25 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .field-input[aria-invalid='true'] {
+    @apply border-err focus:ring-err/25;
+  }
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-ink;
+  }
+  .field-hint {
+    @apply mt-1.5 text-sm text-ink-2;
+  }
+
+  /* Skeleton loading block. */
+  .skeleton {
+    @apply rounded-control bg-hairline/60;
+    background-image: linear-gradient(90deg, transparent 0%, rgb(var(--surface) / 0.6) 50%, transparent 100%);
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+
+  /*
+   * Rendered markdown (documents, answers, previews). Read mode: 70ch measure,
+   * headings stepped by weight and size, tables ruled with hairlines.
+   */
+  .doc-prose {
+    @apply text-base text-ink;
+    max-width: 70ch;
+  }
+  .doc-prose > :first-child {
+    margin-top: 0;
+  }
+  /* One step below the page title: the document never out-shouts the page. */
+  .doc-prose h1 {
+    @apply mb-3 mt-10 text-xl font-semibold;
+  }
+  .doc-prose h2 {
+    @apply mb-3 mt-9 border-b border-hairline pb-2 text-lg font-semibold;
+  }
+  .doc-prose h3 {
+    @apply mb-2 mt-7 text-base font-semibold;
+  }
+  .doc-prose h4,
+  .doc-prose h5,
+  .doc-prose h6 {
+    @apply mb-2 mt-6 text-base font-semibold;
+  }
+  .doc-prose p {
+    @apply my-3 leading-7;
+  }
+  .doc-prose a {
+    @apply font-medium text-flow underline decoration-flow/40 underline-offset-2 hover:decoration-flow;
+  }
+  .doc-prose strong {
+    @apply font-semibold text-ink;
+  }
+  .doc-prose ul,
+  .doc-prose ol {
+    @apply my-3 pl-6 leading-7;
+  }
+  .doc-prose ul {
+    list-style: disc;
+  }
+  .doc-prose ol {
+    list-style: decimal;
+  }
+  .doc-prose li {
+    @apply my-1;
+  }
+  .doc-prose li::marker {
+    color: rgb(var(--ink-3));
+  }
+  .doc-prose blockquote {
+    @apply my-4 rounded-control border border-hairline bg-panel/60 px-4 py-2 text-ink-2;
+  }
+  .doc-prose code {
+    @apply rounded bg-panel px-1.5 py-0.5 font-mono text-[0.85em] text-ink;
+  }
+  .doc-prose pre {
+    @apply my-4 overflow-x-auto rounded-control border border-hairline bg-panel p-4 text-sm leading-6;
+  }
+  .doc-prose pre code {
+    @apply bg-transparent p-0;
+  }
+  .doc-prose hr {
+    @apply my-8 border-hairline;
+  }
+  /* Wide tables scroll sideways instead of crushing their cells on narrow screens. */
+  .doc-prose table {
+    @apply my-5 block overflow-x-auto border-collapse text-sm;
+    max-width: 100%;
+  }
+  .doc-prose th,
+  .doc-prose td {
+    min-width: 8rem;
+  }
+  .doc-prose th {
+    @apply border border-hairline bg-panel px-3 py-2 text-left align-bottom font-semibold text-ink;
+  }
+  .doc-prose td {
+    @apply border border-hairline px-3 py-2 align-top text-ink;
+  }
+  .doc-prose tbody tr:nth-child(even) td {
+    background: rgb(var(--panel) / 0.45);
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}

@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.3
+      - run: bun install --frozen-lockfile
+      - name: Typecheck (app + Convex)
+        run: bun run typecheck
+      - name: Lint
+        run: bun run lint
+      - name: Tests (Convex backend with Claude faked; no secrets needed)
+        run: bun run test
+      - name: Build
+        # .env.production holds only the public Convex URL.
+        run: bun run build

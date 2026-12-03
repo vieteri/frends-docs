@@ -1,0 +1,1021 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T18:03:13+00:00",
+  "title": "Design System: Frends Docs",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "canonical": "rgb(247 249 251)",
+        "oklch": "oklch(98.1% 0.003 247.9)",
+        "cssVar": "--canvas",
+        "tonalRamp": [
+          "oklch(15% 0.003 247.9)",
+          "oklch(25% 0.003 247.9)",
+          "oklch(35% 0.003 247.9)",
+          "oklch(47% 0.003 247.9)",
+          "oklch(59% 0.003 247.9)",
+          "oklch(71% 0.003 247.9)",
+          "oklch(83% 0.003 247.9)",
+          "oklch(95% 0.003 247.9)"
+        ]
+      },
+      "canvas-dark": {
+        "role": "neutral",
+        "displayName": "Canvas (dark)",
+        "canonical": "rgb(14 19 26)",
+        "oklch": "oklch(18.5% 0.016 256.8)",
+        "cssVar": "--canvas",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.016 256.8)",
+          "oklch(25% 0.016 256.8)",
+          "oklch(35% 0.016 256.8)",
+          "oklch(47% 0.016 256.8)",
+          "oklch(59% 0.016 256.8)",
+          "oklch(71% 0.016 256.8)",
+          "oklch(83% 0.016 256.8)",
+          "oklch(95% 0.016 256.8)"
+        ]
+      },
+      "canvas-dot": {
+        "role": "neutral",
+        "displayName": "Canvas Dot",
+        "canonical": "rgb(214 221 230)",
+        "oklch": "oklch(89.5% 0.014 254.6)",
+        "cssVar": "--canvas-dot",
+        "tonalRamp": [
+          "oklch(15% 0.014 254.6)",
+          "oklch(25% 0.014 254.6)",
+          "oklch(35% 0.014 254.6)",
+          "oklch(47% 0.014 254.6)",
+          "oklch(59% 0.014 254.6)",
+          "oklch(71% 0.014 254.6)",
+          "oklch(83% 0.014 254.6)",
+          "oklch(95% 0.014 254.6)"
+        ]
+      },
+      "canvas-dot-dark": {
+        "role": "neutral",
+        "displayName": "Canvas Dot (dark)",
+        "canonical": "rgb(31 40 52)",
+        "oklch": "oklch(27.4% 0.026 255.7)",
+        "cssVar": "--canvas-dot",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.026 255.7)",
+          "oklch(25% 0.026 255.7)",
+          "oklch(35% 0.026 255.7)",
+          "oklch(47% 0.026 255.7)",
+          "oklch(59% 0.026 255.7)",
+          "oklch(71% 0.026 255.7)",
+          "oklch(83% 0.026 255.7)",
+          "oklch(95% 0.026 255.7)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "rgb(255 255 255)",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "cssVar": "--surface",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(25% 0.000 89.9)",
+          "oklch(35% 0.000 89.9)",
+          "oklch(47% 0.000 89.9)",
+          "oklch(59% 0.000 89.9)",
+          "oklch(71% 0.000 89.9)",
+          "oklch(83% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Surface (dark)",
+        "canonical": "rgb(21 28 37)",
+        "oklch": "oklch(22.4% 0.021 254.9)",
+        "cssVar": "--surface",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.021 254.9)",
+          "oklch(25% 0.021 254.9)",
+          "oklch(35% 0.021 254.9)",
+          "oklch(47% 0.021 254.9)",
+          "oklch(59% 0.021 254.9)",
+          "oklch(71% 0.021 254.9)",
+          "oklch(83% 0.021 254.9)",
+          "oklch(95% 0.021 254.9)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "rgb(238 242 246)",
+        "oklch": "oklch(95.9% 0.007 247.9)",
+        "cssVar": "--panel",
+        "tonalRamp": [
+          "oklch(15% 0.007 247.9)",
+          "oklch(25% 0.007 247.9)",
+          "oklch(35% 0.007 247.9)",
+          "oklch(47% 0.007 247.9)",
+          "oklch(59% 0.007 247.9)",
+          "oklch(71% 0.007 247.9)",
+          "oklch(83% 0.007 247.9)",
+          "oklch(95% 0.007 247.9)"
+        ]
+      },
+      "panel-dark": {
+        "role": "neutral",
+        "displayName": "Panel (dark)",
+        "canonical": "rgb(17 24 33)",
+        "oklch": "oklch(20.6% 0.021 254.9)",
+        "cssVar": "--panel",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.021 254.9)",
+          "oklch(25% 0.021 254.9)",
+          "oklch(35% 0.021 254.9)",
+          "oklch(47% 0.021 254.9)",
+          "oklch(59% 0.021 254.9)",
+          "oklch(71% 0.021 254.9)",
+          "oklch(83% 0.021 254.9)",
+          "oklch(95% 0.021 254.9)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "rgb(27 36 48)",
+        "oklch": "oklch(25.7% 0.026 255.8)",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "oklch(15% 0.026 255.8)",
+          "oklch(25% 0.026 255.8)",
+          "oklch(35% 0.026 255.8)",
+          "oklch(47% 0.026 255.8)",
+          "oklch(59% 0.026 255.8)",
+          "oklch(71% 0.026 255.8)",
+          "oklch(83% 0.026 255.8)",
+          "oklch(95% 0.026 255.8)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "rgb(230 235 242)",
+        "oklch": "oklch(93.8% 0.011 256.7)",
+        "cssVar": "--ink",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.011 256.7)",
+          "oklch(25% 0.011 256.7)",
+          "oklch(35% 0.011 256.7)",
+          "oklch(47% 0.011 256.7)",
+          "oklch(59% 0.011 256.7)",
+          "oklch(71% 0.011 256.7)",
+          "oklch(83% 0.011 256.7)",
+          "oklch(95% 0.011 256.7)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "rgb(74 85 101)",
+        "oklch": "oklch(44.6% 0.030 257.7)",
+        "cssVar": "--ink-2",
+        "tonalRamp": [
+          "oklch(15% 0.030 257.7)",
+          "oklch(25% 0.030 257.7)",
+          "oklch(35% 0.030 257.7)",
+          "oklch(47% 0.030 257.7)",
+          "oklch(59% 0.030 257.7)",
+          "oklch(71% 0.030 257.7)",
+          "oklch(83% 0.030 257.7)",
+          "oklch(95% 0.030 257.7)"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink 2 (dark)",
+        "canonical": "rgb(169 180 194)",
+        "oklch": "oklch(76.6% 0.024 254.4)",
+        "cssVar": "--ink-2",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.024 254.4)",
+          "oklch(25% 0.024 254.4)",
+          "oklch(35% 0.024 254.4)",
+          "oklch(47% 0.024 254.4)",
+          "oklch(59% 0.024 254.4)",
+          "oklch(71% 0.024 254.4)",
+          "oklch(83% 0.024 254.4)",
+          "oklch(95% 0.024 254.4)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "rgb(102 113 131)",
+        "oklch": "oklch(54.6% 0.031 260.3)",
+        "cssVar": "--ink-3",
+        "tonalRamp": [
+          "oklch(15% 0.031 260.3)",
+          "oklch(25% 0.031 260.3)",
+          "oklch(35% 0.031 260.3)",
+          "oklch(47% 0.031 260.3)",
+          "oklch(59% 0.031 260.3)",
+          "oklch(71% 0.031 260.3)",
+          "oklch(83% 0.031 260.3)",
+          "oklch(95% 0.031 260.3)"
+        ]
+      },
+      "ink-3-dark": {
+        "role": "neutral",
+        "displayName": "Ink 3 (dark)",
+        "canonical": "rgb(133 146 163)",
+        "oklch": "oklch(65.5% 0.029 255.2)",
+        "cssVar": "--ink-3",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.029 255.2)",
+          "oklch(25% 0.029 255.2)",
+          "oklch(35% 0.029 255.2)",
+          "oklch(47% 0.029 255.2)",
+          "oklch(59% 0.029 255.2)",
+          "oklch(71% 0.029 255.2)",
+          "oklch(83% 0.029 255.2)",
+          "oklch(95% 0.029 255.2)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "rgb(27 36 48)",
+        "oklch": "oklch(25.7% 0.026 255.8)",
+        "cssVar": "--line",
+        "tonalRamp": [
+          "oklch(15% 0.026 255.8)",
+          "oklch(25% 0.026 255.8)",
+          "oklch(35% 0.026 255.8)",
+          "oklch(47% 0.026 255.8)",
+          "oklch(59% 0.026 255.8)",
+          "oklch(71% 0.026 255.8)",
+          "oklch(83% 0.026 255.8)",
+          "oklch(95% 0.026 255.8)"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Line (dark)",
+        "canonical": "rgb(201 211 223)",
+        "oklch": "oklch(86.3% 0.020 252.9)",
+        "cssVar": "--line",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.020 252.9)",
+          "oklch(25% 0.020 252.9)",
+          "oklch(35% 0.020 252.9)",
+          "oklch(47% 0.020 252.9)",
+          "oklch(59% 0.020 252.9)",
+          "oklch(71% 0.020 252.9)",
+          "oklch(83% 0.020 252.9)",
+          "oklch(95% 0.020 252.9)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgb(216 223 231)",
+        "oklch": "oklch(90.1% 0.013 251.6)",
+        "cssVar": "--hairline",
+        "tonalRamp": [
+          "oklch(15% 0.013 251.6)",
+          "oklch(25% 0.013 251.6)",
+          "oklch(35% 0.013 251.6)",
+          "oklch(47% 0.013 251.6)",
+          "oklch(59% 0.013 251.6)",
+          "oklch(71% 0.013 251.6)",
+          "oklch(83% 0.013 251.6)",
+          "oklch(95% 0.013 251.6)"
+        ]
+      },
+      "hairline-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "rgb(41 52 66)",
+        "oklch": "oklch(32.1% 0.029 254.7)",
+        "cssVar": "--hairline",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.029 254.7)",
+          "oklch(25% 0.029 254.7)",
+          "oklch(35% 0.029 254.7)",
+          "oklch(47% 0.029 254.7)",
+          "oklch(59% 0.029 254.7)",
+          "oklch(71% 0.029 254.7)",
+          "oklch(83% 0.029 254.7)",
+          "oklch(95% 0.029 254.7)"
+        ]
+      },
+      "flow": {
+        "role": "primary",
+        "displayName": "Flow Blue",
+        "canonical": "rgb(42 98 214)",
+        "oklch": "oklch(52.9% 0.188 262.5)",
+        "cssVar": "--flow",
+        "tonalRamp": [
+          "oklch(15% 0.160 262.5)",
+          "oklch(25% 0.160 262.5)",
+          "oklch(35% 0.160 262.5)",
+          "oklch(47% 0.160 262.5)",
+          "oklch(59% 0.160 262.5)",
+          "oklch(71% 0.160 262.5)",
+          "oklch(83% 0.160 262.5)",
+          "oklch(95% 0.160 262.5)"
+        ]
+      },
+      "flow-dark": {
+        "role": "primary",
+        "displayName": "Flow Blue (dark)",
+        "canonical": "rgb(127 164 255)",
+        "oklch": "oklch(73.0% 0.139 266.3)",
+        "cssVar": "--flow",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.139 266.3)",
+          "oklch(25% 0.139 266.3)",
+          "oklch(35% 0.139 266.3)",
+          "oklch(47% 0.139 266.3)",
+          "oklch(59% 0.139 266.3)",
+          "oklch(71% 0.139 266.3)",
+          "oklch(83% 0.139 266.3)",
+          "oklch(95% 0.139 266.3)"
+        ]
+      },
+      "flow-soft": {
+        "role": "primary",
+        "displayName": "Flow Soft",
+        "canonical": "rgb(238 243 254)",
+        "oklch": "oklch(96.4% 0.016 266.3)",
+        "cssVar": "--flow-soft",
+        "tonalRamp": [
+          "oklch(15% 0.016 266.3)",
+          "oklch(25% 0.016 266.3)",
+          "oklch(35% 0.016 266.3)",
+          "oklch(47% 0.016 266.3)",
+          "oklch(59% 0.016 266.3)",
+          "oklch(71% 0.016 266.3)",
+          "oklch(83% 0.016 266.3)",
+          "oklch(95% 0.016 266.3)"
+        ]
+      },
+      "flow-soft-dark": {
+        "role": "primary",
+        "displayName": "Flow Soft (dark)",
+        "canonical": "rgb(29 41 66)",
+        "oklch": "oklch(28.3% 0.049 264.0)",
+        "cssVar": "--flow-soft",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.049 264.0)",
+          "oklch(25% 0.049 264.0)",
+          "oklch(35% 0.049 264.0)",
+          "oklch(47% 0.049 264.0)",
+          "oklch(59% 0.049 264.0)",
+          "oklch(71% 0.049 264.0)",
+          "oklch(83% 0.049 264.0)",
+          "oklch(95% 0.049 264.0)"
+        ]
+      },
+      "on-flow": {
+        "role": "primary",
+        "displayName": "On Flow",
+        "canonical": "rgb(255 255 255)",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "cssVar": "--on-flow",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(25% 0.000 89.9)",
+          "oklch(35% 0.000 89.9)",
+          "oklch(47% 0.000 89.9)",
+          "oklch(59% 0.000 89.9)",
+          "oklch(71% 0.000 89.9)",
+          "oklch(83% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "on-flow-dark": {
+        "role": "primary",
+        "displayName": "On Flow (dark)",
+        "canonical": "rgb(14 19 26)",
+        "oklch": "oklch(18.5% 0.016 256.8)",
+        "cssVar": "--on-flow",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.016 256.8)",
+          "oklch(25% 0.016 256.8)",
+          "oklch(35% 0.016 256.8)",
+          "oklch(47% 0.016 256.8)",
+          "oklch(59% 0.016 256.8)",
+          "oklch(71% 0.016 256.8)",
+          "oklch(83% 0.016 256.8)",
+          "oklch(95% 0.016 256.8)"
+        ]
+      },
+      "gateway": {
+        "role": "secondary",
+        "displayName": "Gateway Amber",
+        "canonical": "rgb(242 179 61)",
+        "oklch": "oklch(80.6% 0.147 79.0)",
+        "cssVar": "--gateway",
+        "tonalRamp": [
+          "oklch(15% 0.147 79.0)",
+          "oklch(25% 0.147 79.0)",
+          "oklch(35% 0.147 79.0)",
+          "oklch(47% 0.147 79.0)",
+          "oklch(59% 0.147 79.0)",
+          "oklch(71% 0.147 79.0)",
+          "oklch(83% 0.147 79.0)",
+          "oklch(95% 0.147 79.0)"
+        ]
+      },
+      "gateway-dark": {
+        "role": "secondary",
+        "displayName": "Gateway Amber (dark)",
+        "canonical": "rgb(242 179 61)",
+        "oklch": "oklch(80.6% 0.147 79.0)",
+        "cssVar": "--gateway",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.147 79.0)",
+          "oklch(25% 0.147 79.0)",
+          "oklch(35% 0.147 79.0)",
+          "oklch(47% 0.147 79.0)",
+          "oklch(59% 0.147 79.0)",
+          "oklch(71% 0.147 79.0)",
+          "oklch(83% 0.147 79.0)",
+          "oklch(95% 0.147 79.0)"
+        ]
+      },
+      "gateway-soft": {
+        "role": "secondary",
+        "displayName": "Gateway Soft",
+        "canonical": "rgb(253 243 222)",
+        "oklch": "oklch(96.6% 0.030 85.6)",
+        "cssVar": "--gateway-soft",
+        "tonalRamp": [
+          "oklch(15% 0.030 85.6)",
+          "oklch(25% 0.030 85.6)",
+          "oklch(35% 0.030 85.6)",
+          "oklch(47% 0.030 85.6)",
+          "oklch(59% 0.030 85.6)",
+          "oklch(71% 0.030 85.6)",
+          "oklch(83% 0.030 85.6)",
+          "oklch(95% 0.030 85.6)"
+        ]
+      },
+      "gateway-soft-dark": {
+        "role": "secondary",
+        "displayName": "Gateway Soft (dark)",
+        "canonical": "rgb(58 45 20)",
+        "oklch": "oklch(30.5% 0.043 82.3)",
+        "cssVar": "--gateway-soft",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.043 82.3)",
+          "oklch(25% 0.043 82.3)",
+          "oklch(35% 0.043 82.3)",
+          "oklch(47% 0.043 82.3)",
+          "oklch(59% 0.043 82.3)",
+          "oklch(71% 0.043 82.3)",
+          "oklch(83% 0.043 82.3)",
+          "oklch(95% 0.043 82.3)"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Done Green",
+        "canonical": "rgb(22 112 74)",
+        "oklch": "oklch(48.5% 0.102 159.7)",
+        "cssVar": "--ok",
+        "tonalRamp": [
+          "oklch(15% 0.102 159.7)",
+          "oklch(25% 0.102 159.7)",
+          "oklch(35% 0.102 159.7)",
+          "oklch(47% 0.102 159.7)",
+          "oklch(59% 0.102 159.7)",
+          "oklch(71% 0.102 159.7)",
+          "oklch(83% 0.102 159.7)",
+          "oklch(95% 0.102 159.7)"
+        ]
+      },
+      "ok-dark": {
+        "role": "tertiary",
+        "displayName": "Done Green (dark)",
+        "canonical": "rgb(69 192 138)",
+        "oklch": "oklch(72.5% 0.135 160.9)",
+        "cssVar": "--ok",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.135 160.9)",
+          "oklch(25% 0.135 160.9)",
+          "oklch(35% 0.135 160.9)",
+          "oklch(47% 0.135 160.9)",
+          "oklch(59% 0.135 160.9)",
+          "oklch(71% 0.135 160.9)",
+          "oklch(83% 0.135 160.9)",
+          "oklch(95% 0.135 160.9)"
+        ]
+      },
+      "ok-soft": {
+        "role": "tertiary",
+        "displayName": "Done Soft",
+        "canonical": "rgb(232 246 239)",
+        "oklch": "oklch(96.1% 0.017 164.7)",
+        "cssVar": "--ok-soft",
+        "tonalRamp": [
+          "oklch(15% 0.017 164.7)",
+          "oklch(25% 0.017 164.7)",
+          "oklch(35% 0.017 164.7)",
+          "oklch(47% 0.017 164.7)",
+          "oklch(59% 0.017 164.7)",
+          "oklch(71% 0.017 164.7)",
+          "oklch(83% 0.017 164.7)",
+          "oklch(95% 0.017 164.7)"
+        ]
+      },
+      "ok-soft-dark": {
+        "role": "tertiary",
+        "displayName": "Done Soft (dark)",
+        "canonical": "rgb(19 48 36)",
+        "oklch": "oklch(28.2% 0.042 164.4)",
+        "cssVar": "--ok-soft",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.042 164.4)",
+          "oklch(25% 0.042 164.4)",
+          "oklch(35% 0.042 164.4)",
+          "oklch(47% 0.042 164.4)",
+          "oklch(59% 0.042 164.4)",
+          "oklch(71% 0.042 164.4)",
+          "oklch(83% 0.042 164.4)",
+          "oklch(95% 0.042 164.4)"
+        ]
+      },
+      "err": {
+        "role": "tertiary",
+        "displayName": "Error Red",
+        "canonical": "rgb(182 51 51)",
+        "oklch": "oklch(52.1% 0.168 25.2)",
+        "cssVar": "--err",
+        "tonalRamp": [
+          "oklch(15% 0.160 25.2)",
+          "oklch(25% 0.160 25.2)",
+          "oklch(35% 0.160 25.2)",
+          "oklch(47% 0.160 25.2)",
+          "oklch(59% 0.160 25.2)",
+          "oklch(71% 0.160 25.2)",
+          "oklch(83% 0.160 25.2)",
+          "oklch(95% 0.160 25.2)"
+        ]
+      },
+      "err-dark": {
+        "role": "tertiary",
+        "displayName": "Error Red (dark)",
+        "canonical": "rgb(240 117 117)",
+        "oklch": "oklch(70.6% 0.152 21.7)",
+        "cssVar": "--err",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.152 21.7)",
+          "oklch(25% 0.152 21.7)",
+          "oklch(35% 0.152 21.7)",
+          "oklch(47% 0.152 21.7)",
+          "oklch(59% 0.152 21.7)",
+          "oklch(71% 0.152 21.7)",
+          "oklch(83% 0.152 21.7)",
+          "oklch(95% 0.152 21.7)"
+        ]
+      },
+      "err-soft": {
+        "role": "tertiary",
+        "displayName": "Error Soft",
+        "canonical": "rgb(252 238 238)",
+        "oklch": "oklch(96.0% 0.015 17.4)",
+        "cssVar": "--err-soft",
+        "tonalRamp": [
+          "oklch(15% 0.015 17.4)",
+          "oklch(25% 0.015 17.4)",
+          "oklch(35% 0.015 17.4)",
+          "oklch(47% 0.015 17.4)",
+          "oklch(59% 0.015 17.4)",
+          "oklch(71% 0.015 17.4)",
+          "oklch(83% 0.015 17.4)",
+          "oklch(95% 0.015 17.4)"
+        ]
+      },
+      "err-soft-dark": {
+        "role": "tertiary",
+        "displayName": "Error Soft (dark)",
+        "canonical": "rgb(60 25 28)",
+        "oklch": "oklch(26.6% 0.055 16.2)",
+        "cssVar": "--err-soft",
+        "theme": "dark",
+        "tonalRamp": [
+          "oklch(15% 0.055 16.2)",
+          "oklch(25% 0.055 16.2)",
+          "oklch(35% 0.055 16.2)",
+          "oklch(47% 0.055 16.2)",
+          "oklch(59% 0.055 16.2)",
+          "oklch(71% 0.055 16.2)",
+          "oklch(83% 0.055 16.2)",
+          "oklch(95% 0.055 16.2)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title, the only h1; sits beside a 24px start event."
+      },
+      "title-lg": {
+        "displayName": "Title Lg",
+        "purpose": "Ask question heading, auth card title, h1 inside rendered documents."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Empty-state titles, wordmark, h2 inside rendered documents."
+      },
+      "title-sm": {
+        "displayName": "Title Sm",
+        "purpose": "Task-box header titles, document row names, h3+ in prose."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All UI text; descriptions in ink-2 at a 70ch measure."
+      },
+      "body-reading": {
+        "displayName": "Body Reading",
+        "purpose": "Paragraphs and lists inside .doc-prose (leading 1.75rem, 70ch)."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Medium buttons and mobile nav tasks (500 at body size)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Small buttons, nav tasks, flow steps, field labels, status labels, segmented options."
+      },
+      "body-sm": {
+        "displayName": "Body Sm",
+        "purpose": "Notices, field hints, meta lines, counts, timestamps, table cells, toasts."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Flow-step detail counts, timestamps, home diagram labels, small segments."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Machine text only: refs, ids, keywords, costs, tokens, scores, code, JSON, HTTP labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 1px 2px rgb(16 24 40 / 0.06), 0 4px 12px -2px rgb(16 24 40 / 0.08)",
+        "purpose": "Selected segmented option only. Not themed (fixed slate)."
+      },
+      {
+        "name": "pop",
+        "value": "0 2px 4px rgb(16 24 40 / 0.08), 0 12px 32px -8px rgb(16 24 40 / 0.22)",
+        "purpose": "Toasts and the focused skip link: layers over content. Not themed (fixed slate)."
+      },
+      {
+        "name": "token-halo",
+        "value": "0 0 0 3px rgb(var(--flow) / 0.2)",
+        "purpose": "Halo around the travelling FlowSteps token."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid rgb(var(--flow)); outline-offset: 2px; border-radius: 6px",
+        "purpose": "Global :focus-visible treatment."
+      },
+      {
+        "name": "field-focus",
+        "value": "border-color: rgb(var(--flow)); box-shadow: 0 0 0 2px rgb(var(--flow) / 0.25)",
+        "purpose": "Input focus (err variant when aria-invalid)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "token-travel",
+        "value": "token-travel 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite",
+        "purpose": "Token simulation along a live FlowSteps connector; fades in 0-12%, out 88-100%. Hidden under reduced motion."
+      },
+      {
+        "name": "ease-token",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing of the travelling token."
+      },
+      {
+        "name": "shimmer",
+        "value": "shimmer 1.8s linear infinite",
+        "purpose": "Skeleton sweep (background-position -200% to 200%)."
+      },
+      {
+        "name": "pulse",
+        "value": "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "purpose": "Running gateway diamond and the streaming caret."
+      },
+      {
+        "name": "spin",
+        "value": "spin 1s linear infinite",
+        "purpose": "Inline spinner in buttons and status lines."
+      },
+      {
+        "name": "duration-control",
+        "value": "150ms",
+        "purpose": "Colour transitions on buttons, inputs, nav, rows, toggles."
+      },
+      {
+        "name": "duration-state",
+        "value": "200ms",
+        "purpose": "Flow-step state and highlighted source row."
+      },
+      {
+        "name": "duration-meter",
+        "value": "300ms",
+        "purpose": "Meter width changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation-duration/transition-duration: 0.01ms !important",
+        "purpose": "Global clamp under prefers-reduced-motion; token removed."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "base",
+        "value": "0px",
+        "note": "single column; 16px gutters; test at 390px"
+      },
+      {
+        "name": "sm",
+        "value": "640px",
+        "note": "24px gutters, 20px box padding, 40px page padding"
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "note": "lanes go side by side; desktop nav lane; 32px gutters"
+      },
+      {
+        "name": "xl",
+        "value": "1280px",
+        "note": "editor | preview split; email shown in header"
+      }
+    ],
+    "strokes": [
+      {
+        "name": "stroke",
+        "value": "1.5px",
+        "purpose": "BPMN resting stroke: boxes, buttons, inputs, steps, connectors, glyphs."
+      },
+      {
+        "name": "thick",
+        "value": "3px",
+        "purpose": "Active / current / error stroke."
+      },
+      {
+        "name": "hairline",
+        "value": "1px",
+        "purpose": "Dividers and table rules."
+      }
+    ],
+    "widths": [
+      {
+        "name": "page",
+        "value": "76rem"
+      },
+      {
+        "name": "narrow",
+        "value": "48rem"
+      },
+      {
+        "name": "header",
+        "value": "96rem"
+      },
+      {
+        "name": "prose",
+        "value": "70ch"
+      },
+      {
+        "name": "ask-aside",
+        "value": "18rem"
+      },
+      {
+        "name": "apis-list",
+        "value": "16rem"
+      },
+      {
+        "name": "header-height",
+        "value": "64px"
+      }
+    ],
+    "canvas": {
+      "background": "rgb(var(--canvas)) radial-gradient(rgb(var(--canvas-dot)) 1px, transparent 1.2px) 0 0 / 20px 20px fixed"
+    },
+    "themes": {
+      "mechanism": "class .dark on <html>; default from prefers-color-scheme; choice persisted in localStorage('theme')",
+      "tokenFormat": "space-separated RGB triples; use rgb(var(--token)) or rgb(var(--token) / alpha)"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one flow-blue action per view that moves the process forward.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Generate document</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 8px; border: 1.5px solid transparent; font: 500 0.9375rem/1.5rem var(--font-sans, Geist, system-ui, sans-serif); white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms, border-color 150ms; } .ds-btn:focus-visible { outline: 2px solid rgb(var(--flow)); outline-offset: 2px; } .ds-btn:disabled { opacity: 0.5; pointer-events: none; } .ds-btn-primary { background: rgb(var(--flow)); color: rgb(var(--on-flow)); border-color: rgb(var(--flow)); } .ds-btn-primary:hover { background: rgb(var(--flow) / 0.9); } .ds-btn-primary:active { background: rgb(var(--flow) / 0.8); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default button: surface fill, ink text, line stroke at 80%.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Evaluate</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 8px; border: 1.5px solid transparent; font: 500 0.9375rem/1.5rem var(--font-sans, Geist, system-ui, sans-serif); white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms, border-color 150ms; } .ds-btn:focus-visible { outline: 2px solid rgb(var(--flow)); outline-offset: 2px; } .ds-btn:disabled { opacity: 0.5; pointer-events: none; } .ds-btn-secondary { background: rgb(var(--surface)); color: rgb(var(--ink)); border-color: rgb(var(--line) / 0.8); } .ds-btn-secondary:hover { background: rgb(var(--panel)); } .ds-btn-secondary:active { background: rgb(var(--panel) / 0.7); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Tertiary actions (Copy markdown, View raw, Sign out): no fill, no stroke.",
+      "html": "<button class=\"ds-btn ds-btn-ghost\">Copy markdown</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 8px; border: 1.5px solid transparent; font: 500 0.9375rem/1.5rem var(--font-sans, Geist, system-ui, sans-serif); white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms, border-color 150ms; } .ds-btn:focus-visible { outline: 2px solid rgb(var(--flow)); outline-offset: 2px; } .ds-btn:disabled { opacity: 0.5; pointer-events: none; } .ds-btn-ghost { background: transparent; color: rgb(var(--ink-2)); } .ds-btn-ghost:hover { background: rgb(var(--panel)); color: rgb(var(--ink)); }"
+    },
+    {
+      "name": "Task Box",
+      "kind": "card",
+      "refersTo": "task-box",
+      "description": "The one container: a BPMN task. Headed lane with glyph; .ds-task-active is the running task.",
+      "html": "<section class=\"ds-task\"><header class=\"ds-task-head\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h8.5L19 7.5V21H6z\"/><path d=\"M14.5 3v4.5H19\"/></svg><h2>Document</h2></header><div class=\"ds-task-body\">Claude's draft streams in here.</div></section>",
+      "css": ".ds-task { background: rgb(var(--surface)); color: rgb(var(--ink)); border: 1.5px solid rgb(var(--line) / 0.7); border-radius: 12px; font: 400 0.9375rem/1.5rem var(--font-sans, Geist, system-ui, sans-serif); } .ds-task-active { border: 3px solid rgb(var(--flow)); } .ds-task-head { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 20px; border-bottom: 1px solid rgb(var(--hairline)); color: rgb(var(--ink-2)); } .ds-task-head h2 { margin: 0; font-size: 0.9375rem; font-weight: 600; color: rgb(var(--ink)); } .ds-task-body { padding: 20px; color: rgb(var(--ink-2)); }"
+    },
+    {
+      "name": "Field Input",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Label + control + hint; flow border and 25% ring on focus, err when aria-invalid.",
+      "html": "<label class=\"ds-label\" for=\"ds-in\">Process JSON</label><input id=\"ds-in\" class=\"ds-input\" placeholder=\"Paste the process export JSON here\"><p class=\"ds-hint\">Exported from Frends. Paste the whole JSON.</p>",
+      "css": ".ds-label { display: block; margin-bottom: 6px; font: 500 0.8125rem/1.25rem var(--font-sans, Geist, sans-serif); color: rgb(var(--ink)); } .ds-input { display: block; width: 100%; padding: 8px 12px; border: 1.5px solid rgb(var(--hairline)); border-radius: 8px; background: rgb(var(--surface)); color: rgb(var(--ink)); font: 400 0.9375rem/1.5rem var(--font-sans, Geist, sans-serif); caret-color: rgb(var(--flow)); transition: border-color 150ms, box-shadow 150ms; } .ds-input::placeholder { color: rgb(var(--ink-3)); } .ds-input:hover { border-color: rgb(var(--ink-3)); } .ds-input:focus, .ds-input:focus-visible { outline: none; border-color: rgb(var(--flow)); box-shadow: 0 0 0 2px rgb(var(--flow) / 0.25); } .ds-input[aria-invalid=\"true\"] { border-color: rgb(var(--err)); } .ds-hint { margin-top: 6px; font-size: 0.8125rem; line-height: 1.25rem; color: rgb(var(--ink-2)); }"
+    },
+    {
+      "name": "Header Nav Lane",
+      "kind": "nav",
+      "refersTo": "nav-task",
+      "description": "Navigation as a lane of tasks joined by dashes; the current page is the active task (3px flow).",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\"><svg viewBox=\"0 0 40 24\" width=\"40\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"12\" r=\"4.5\"/><path d=\"M10.5 12H21\"/><path d=\"m18.5 9.5 3 2.5-3 2.5\"/><path d=\"M24.5 4.5h7l4 4v11h-11z\"/><path d=\"M31.5 4.5v4h4\"/></svg><b>Frends Docs</b></span><a class=\"ds-navtask ds-on\" href=\"#\" aria-current=\"page\">Generate</a><i></i><a class=\"ds-navtask\" href=\"#\">Documents</a><i></i><a class=\"ds-navtask\" href=\"#\">Ask</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 0; height: 64px; padding: 0 24px; background: rgb(var(--panel) / 0.9); border-bottom: 1px solid rgb(var(--hairline)); font: 500 0.8125rem/1.25rem var(--font-sans, Geist, sans-serif); } .ds-brand { display: flex; align-items: center; gap: 10px; margin-right: 16px; color: rgb(var(--ink)); } .ds-brand svg { color: rgb(var(--flow)); } .ds-brand b { font-size: 1.125rem; font-weight: 600; color: rgb(var(--ink)); letter-spacing: -0.025em; } .ds-nav i { width: 12px; height: 1.5px; margin: 0 4px; background: rgb(var(--line) / 0.3); } .ds-navtask { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; border-radius: 8px; border: 1.5px solid transparent; color: rgb(var(--ink-2)); text-decoration: none; transition: background-color 150ms, color 150ms, border-color 150ms; } .ds-navtask:hover { border-color: rgb(var(--hairline)); background: rgb(var(--surface)); color: rgb(var(--ink)); } .ds-navtask.ds-on { border: 3px solid rgb(var(--flow)); background: rgb(var(--surface)); color: rgb(var(--ink)); } .ds-navtask:focus-visible { outline: 2px solid rgb(var(--flow)); outline-offset: 2px; }"
+    },
+    {
+      "name": "FlowSteps (token simulation)",
+      "kind": "custom",
+      "refersTo": "flow-step",
+      "description": "Signature: start event, steps (done / active / todo), end event; a token travels the live connector.",
+      "html": "<ol class=\"ds-flow\"><li class=\"ds-ev\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"12\" cy=\"12\" r=\"8\"/></svg></li><li class=\"ds-conn ds-on\"><span></span></li><li class=\"ds-step ds-done\"><svg viewBox=\"0 0 20 20\" width=\"16\" height=\"16\" fill=\"currentColor\"><path fill-rule=\"evenodd\" d=\"M16.7 4.15a.75.75 0 0 1 .14 1.05l-8 10.5a.75.75 0 0 1-1.12.08l-4.5-4.5a.75.75 0 1 1 1.06-1.06l3.9 3.9 7.47-9.82a.75.75 0 0 1 1.05-.15Z\" clip-rule=\"evenodd\"/></svg> Process export</li><li class=\"ds-conn ds-on ds-live\"><span></span><em></em></li><li class=\"ds-step ds-active\">Draft</li><li class=\"ds-conn\"><span></span></li><li class=\"ds-step ds-todo\">Save</li><li class=\"ds-conn\"><span></span></li><li class=\"ds-ev ds-end\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><circle cx=\"12\" cy=\"12\" r=\"7.5\"/></svg></li></ol>",
+      "css": "@keyframes ds-token { 0% { left: 0%; opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { left: 100%; opacity: 0; } } .ds-flow { display: flex; align-items: center; list-style: none; margin: 0; padding: 0; font: 500 0.8125rem/1.25rem var(--font-sans, Geist, sans-serif); } .ds-ev { display: flex; color: rgb(var(--ink)); } .ds-ev.ds-end { color: rgb(var(--line) / 0.4); } .ds-conn { position: relative; flex: 1; min-width: 32px; height: 1.5px; background: rgb(var(--line) / 0.4); } .ds-conn.ds-on { background: rgb(var(--flow)); } .ds-conn span { position: absolute; right: -1px; top: 50%; transform: translateY(-50%); border-left: 7px solid rgb(var(--line) / 0.4); border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; } .ds-conn.ds-on span { border-left-color: rgb(var(--flow)); } .ds-conn em { position: absolute; top: 50%; width: 10px; height: 10px; border-radius: 9999px; background: rgb(var(--flow)); box-shadow: 0 0 0 3px rgb(var(--flow) / 0.2); transform: translate(-50%, -50%); animation: ds-token 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite; } .ds-step { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px; border-radius: 8px; background: rgb(var(--surface)); white-space: nowrap; transition: border-color 200ms, color 200ms; } .ds-step.ds-done { border: 1.5px solid rgb(var(--line) / 0.7); color: rgb(var(--ink)); } .ds-step.ds-done svg { color: rgb(var(--ok)); } .ds-step.ds-active { border: 3px solid rgb(var(--flow)); color: rgb(var(--ink)); } .ds-step.ds-todo { border: 1.5px dashed rgb(var(--line) / 0.4); color: rgb(var(--ink-3)); } @media (prefers-reduced-motion: reduce) { .ds-conn em { display: none; } }"
+    },
+    {
+      "name": "StatusGateway",
+      "kind": "custom",
+      "refersTo": "status-gateway",
+      "description": "The only status form: gateway diamond + label. Pending amber, running flow (pulsing), done ok, error err.",
+      "html": "<span class=\"ds-gw\"><svg class=\"ds-gw-pending\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5 21.5 12 12 21.5 2.5 12z\"/></svg><span>Pending</span></span> <span class=\"ds-gw ds-gw-run\"><svg class=\"ds-gw-running\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5 21.5 12 12 21.5 2.5 12z\"/><path d=\"M12 8v8M8 12h8\" stroke-width=\"2\"/></svg><span>Running</span></span> <span class=\"ds-gw\"><svg class=\"ds-gw-done\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5 21.5 12 12 21.5 2.5 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\" stroke-width=\"2\"/></svg><span>Done</span></span> <span class=\"ds-gw\"><svg class=\"ds-gw-error\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5 21.5 12 12 21.5 2.5 12z\"/><path d=\"M9 9l6 6M15 9l-6 6\" stroke-width=\"2\"/></svg><span>Failed</span></span>",
+      "css": "@keyframes ds-pulse { 50% { opacity: 0.5; } } .ds-gw { display: inline-flex; align-items: center; gap: 6px; margin-right: 16px; font: 500 0.8125rem/1.25rem var(--font-sans, Geist, sans-serif); } .ds-gw span { color: rgb(var(--ink-2)); } .ds-gw-pending { stroke: rgb(var(--ink)); fill: rgb(var(--gateway)); } .ds-gw-running { stroke: rgb(var(--flow)); fill: rgb(var(--flow-soft)); } .ds-gw-done { stroke: rgb(var(--ok)); fill: rgb(var(--ok-soft)); } .ds-gw-error { stroke: rgb(var(--err)); fill: rgb(var(--err-soft)); } .ds-gw-run svg { animation: ds-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; } @media (prefers-reduced-motion: reduce) { .ds-gw-run svg { animation: none; } }"
+    },
+    {
+      "name": "Notice",
+      "kind": "custom",
+      "refersTo": "notice-error",
+      "description": "Inline message naming problem and recovery; tones info / success / warning / error.",
+      "html": "<div class=\"ds-notice ds-notice-error\" role=\"alert\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"m9.75 9.75 4.5 4.5m0-4.5-4.5 4.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z\"/></svg><div><p class=\"ds-notice-title\">Generation failed</p><p class=\"ds-notice-body\">This month's Claude budget is used up. AI features resume on the 1st.</p></div></div><div class=\"ds-notice ds-notice-info\" role=\"status\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z\"/></svg><div><p class=\"ds-notice-body\">Saved documents are visible to everyone signed in.</p></div></div>",
+      "css": ".ds-notice { display: flex; gap: 12px; margin-bottom: 8px; padding: 12px 16px; border-radius: 8px; border: 1px solid; font: 400 0.8125rem/1.25rem var(--font-sans, Geist, sans-serif); color: rgb(var(--ink)); } .ds-notice p { margin: 0; } .ds-notice-title { font-weight: 600; } .ds-notice-body { color: rgb(var(--ink-2)); } .ds-notice-error { background: rgb(var(--err-soft)); border-color: rgb(var(--err) / 0.4); } .ds-notice-error svg { color: rgb(var(--err)); flex-shrink: 0; } .ds-notice-info { background: rgb(var(--flow-soft)); border-color: rgb(var(--flow) / 0.4); } .ds-notice-info svg { color: rgb(var(--flow)); flex-shrink: 0; }"
+    },
+    {
+      "name": "Machine Chips",
+      "kind": "chip",
+      "refersTo": "mono-chip",
+      "description": "Mono chips for keywords and HTTP labels, and the inline citation chip. Data labels, never process status.",
+      "html": "<span class=\"ds-chip\">int140.01</span> <span class=\"ds-http ds-get\">GET</span> <span class=\"ds-http ds-del\">DELETE</span> <a class=\"ds-cite\" href=\"#\">3</a>",
+      "css": ".ds-chip { display: inline-block; padding: 2px 8px; border: 1px solid rgb(var(--hairline)); border-radius: 6px; background: rgb(var(--surface)); color: rgb(var(--ink-2)); font: 400 0.75rem/1rem var(--font-mono, 'Geist Mono', ui-monospace, monospace); font-variant-numeric: tabular-nums; } .ds-http { display: inline-flex; justify-content: center; width: 64px; padding: 2px 0; border-radius: 6px; font: 600 0.75rem/1rem var(--font-mono, 'Geist Mono', ui-monospace, monospace); } .ds-http.ds-get { background: rgb(var(--flow-soft)); color: rgb(var(--flow)); } .ds-http.ds-del { background: rgb(var(--err-soft)); color: rgb(var(--err)); } .ds-cite { display: inline-flex; align-items: center; justify-content: center; min-width: 1.15rem; height: 1.15rem; padding: 0 4px; border: 1px solid rgb(var(--flow) / 0.5); border-radius: 5px; background: rgb(var(--flow-soft)); color: rgb(var(--flow)); font: 600 0.7rem/1 var(--font-mono, 'Geist Mono', ui-monospace, monospace); text-decoration: none; transition: background-color 150ms, color 150ms; } .ds-cite:hover { background: rgb(var(--flow)); color: rgb(var(--on-flow)); } .ds-cite:focus-visible { outline: 2px solid rgb(var(--flow)); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Process Notation",
+    "overview": "Frends Docs is drawn in BPMN, the notation its users model integrations in every day inside the Frends process editor. The page ground is the editor's canvas: a cool near-white (dark: deep blue-black) with a quiet 20px dot grid. Work sits on it as task boxes: white rounded rectangles with a thin ink stroke. Steps are joined by sequence flows, documents are data objects (a page with a folded corner), the archive is a data store (a cylinder), and status is a gateway diamond. A builder reads a screen the way they read a process diagram: where it starts, which task is active, what feeds what, where it ends.\n\nThe system is quiet and dense. It uses one sans family, a small fixed-rem scale on a 15px body, hairline dividers, almost no shadow, and one saturated hue. Flow blue is the only colour that moves. It marks the action that pushes the process forward, the active task, the token travelling a sequence flow while Claude works, and the dashed message flow from a citation to its source. Amber, green and red appear only as event and gateway states. The product refuses the category default, a neutral sidebar dashboard of same-size cards. Navigation is itself a lane of tasks, and every page opens with a start event.\n\nThe signature interaction is token simulation. While a run is in progress (generate, ask, evaluate, import, index), a flow-blue token travels the connector into the active step, and that step is drawn with a thick stroke. With reduced motion, the token is gone and only the thick active step remains.",
+    "keyCharacteristics": [
+      "Dot-grid canvas ground; white task boxes with a 1.5px ink stroke at 70% and a 12px radius.",
+      "Two stroke weights carry all state: 1.5px at rest, 3px for active, current or error.",
+      "One hue that moves (flow blue); amber, green and red only as gateway and event states.",
+      "Every page starts with a start event beside its title; running processes show a FlowSteps sequence flow ending in an end event.",
+      "Glyphs are authored BPMN shapes (start, end, timer, task, data object, data store, gateway, message flow) and always carry meaning.",
+      "Light and dark are the same system: every colour is a token that swaps under `.dark`.",
+      "Bilingual (FI/EN) at every width; long Finnish compounds hyphenate rather than overflow."
+    ],
+    "rules": [
+      {
+        "name": "The Flow Means Movement Rule",
+        "body": "Flow blue appears only where something moves or can be moved: an action, a selection, an active or traversed flow, a citation path, a link in prose, or the brand mark. It never fills a container, tints a section or decorates at rest. Neutral meters use ink-2, not blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Blue Action Rule",
+        "body": "Each view has exactly one primary (flow-filled) button: the step that moves the process forward. When that step is done, the button demotes. On Generate, \"Generate document\" becomes secondary once a draft exists, and \"Save to archive\" becomes the primary.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tokens Only Rule",
+        "body": "Colour comes only from the tokens above. Raw palette utilities (gray, slate, blue and so on), `white`, `black`, hex values and `dark:` colour variants are banned in components. Themes swap by the `.dark` class on `<html>`; the default follows `prefers-color-scheme`, and the user's choice is remembered.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink On Amber Rule",
+        "body": "Amber is a fill and a border, never a text colour. Text and icons sitting on amber or amber-soft are ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Geist sets all UI. Geist Mono is only for machine text: refs, ids, keywords, tokens, costs, code, JSON and HTTP labels. Prose is never set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Document Never Out-Shouts The Page Rule",
+        "body": "A rendered document's `h1` is Title Large (1.375rem), one step below the page Headline (1.75rem).",
+        "section": "typography"
+      },
+      {
+        "name": "The No Kicker Rule",
+        "body": "Section labels are Label or Title Small, semibold, in ink and sentence case. No uppercase, no tracked-out small caps, no eyebrow line above a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Same Frame Rule",
+        "body": "Navigation pages share the default frame, so the start event and title land in the same place on every page.",
+        "section": "layout"
+      },
+      {
+        "name": "The Two Lanes Rule",
+        "body": "Input/output work is two headed lanes: input on the left, output on the right. They collapse to one column below lg, and the output lane goes active while it runs.",
+        "section": "layout"
+      },
+      {
+        "name": "The Rows Not Boxes Rule",
+        "body": "Several things of one kind are hairline-divided rows in a single task box.",
+        "section": "layout"
+      },
+      {
+        "name": "The Stroke Not Shadow Rule",
+        "body": "Containers separate from the canvas by stroke, never by shadow. A shadow means the element floats above the page.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Two Strokes Rule",
+        "body": "State is drawn with stroke weight before colour. 1.5px is at rest. 3px is active, current or failed. Dashed means not reached yet.",
+        "section": "shapes"
+      },
+      {
+        "name": "The No Nesting Rule",
+        "body": "Task boxes never contain task boxes. Inside a box, group with hairline dividers and spacing.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** wrap every page in the page frame (default width for navigation pages, narrow for reading and auth) with exactly one page header, whose title is the only `h1`, beside its start event.",
+      "**Do** put every container in a task box: 1.5px line-at-70% stroke, 12px radius, surface fill. Turn it active (3px flow) while it is the running or selected task.",
+      "**Do** show any running process as FlowSteps with token simulation, and send the matching step to error when its input fails validation.",
+      "**Do** express every status with StatusGateway (the diamond plus a label from the shared status words).",
+      "**Do** give each view one flow-blue primary action, and demote it to secondary once its step is done.",
+      "**Do** use only the colour tokens and let `.dark` swap them. Every screen holds in light and dark, in English and Finnish, and at 390px wide.",
+      "**Do** give every data view a skeleton sized like its content, an empty state that names the next step, and an error notice that names the problem and the recovery.",
+      "**Do** set refs, ids, keywords, costs, tokens, scores and code in Geist Mono with tabular figures, and everything else in Geist.",
+      "**Do** render markdown inside `.doc-prose`, and keep a rendered document's headings one step below the page title.",
+      "**Do** let long Finnish words hyphenate and break. Flow strips, code, tables and raw source scroll sideways inside their own region."
+    ],
+    "donts": [
+      "**Don't** nest task boxes, stack same-object items as separate boxes, or build same-size icon-heading-text card grids.",
+      "**Don't** use coloured status pills or badges for process status. Machine labels (keywords, HTTP methods and codes, citation numbers) are the only chips.",
+      "**Don't** use flow blue as decoration: no blue fills on containers, blue section tints or blue neutral meters.",
+      "**Don't** set text in amber. Text on gateway fills is ink.",
+      "**Don't** add kicker or eyebrow labels, uppercase tracked section labels, gradient text, coloured `border-l-4` callouts or hero-metric tiles.",
+      "**Don't** add shadows to resting containers or use hard offset shadows. Lift is for the selected segment and Pop for toasts and the skip link.",
+      "**Don't** add translucent or glass surfaces. The sticky header is the only translucent plane.",
+      "**Don't** use emoji or unicode characters as icons, or draw a BPMN glyph where it carries no meaning.",
+      "**Don't** centre a full-page spinner. Use skeletons, and keep spinners inline.",
+      "**Don't** open a modal for a task that fits inline, or use raw palette utilities, hex values or `dark:` colour classes in components."
+    ]
+  }
+}

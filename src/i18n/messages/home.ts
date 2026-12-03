@@ -1,0 +1,41 @@
+import { defineMessages } from "../define";
+
+/** The signed-out landing page: what the product does, the two processes, and the way in. */
+export const home = defineMessages(
+  {
+    intro: "Generate technical documentation for your Frends processes with AI, and ask questions that cite the documents and API specs behind each answer.",
+    createAccount: "Create account",
+    generateTitle: "Generate a document",
+    generateBody: "Export a Frends process, find similar documents, draft the new one and save it to the archive.",
+    generateFlowLabel: "How a document is generated",
+    generateStepExport: "Export process",
+    generateStepSimilar: "Similar documents",
+    generateStepDraft: "Draft",
+    generateStepSave: "Save",
+    askTitle: "Ask the archive",
+    askBody: "Ask in Finnish or English and get an answer with the sources it cites.",
+    askFlowLabel: "How a question is answered",
+    askStepQuestion: "Question",
+    askStepKeywords: "Keywords",
+    askStepSources: "Sources",
+    askStepAnswer: "Answer",
+  },
+  {
+    intro: "Luo teknistä dokumentaatiota Frends-prosesseillesi tekoälyn avulla ja kysy kysymyksiä, joiden vastaukset viittaavat dokumentteihin ja API-speksteihin.",
+    createAccount: "Luo tili",
+    generateTitle: "Luo dokumentti",
+    generateBody: "Vie Frends-prosessi, etsi samankaltaiset dokumentit, luonnostele uusi dokumentti ja tallenna se arkistoon.",
+    generateFlowLabel: "Näin dokumentti luodaan",
+    generateStepExport: "Vie prosessi",
+    generateStepSimilar: "Samankaltaiset dokumentit",
+    generateStepDraft: "Luonnos",
+    generateStepSave: "Tallenna",
+    askTitle: "Kysy arkistolta",
+    askBody: "Kysy suomeksi tai englanniksi ja saat vastauksen lähteineen.",
+    askFlowLabel: "Näin kysymykseen vastataan",
+    askStepQuestion: "Kysymys",
+    askStepKeywords: "Hakusanat",
+    askStepSources: "Lähteet",
+    askStepAnswer: "Vastaus",
+  },
+);

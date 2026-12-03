@@ -1,0 +1,86 @@
+<svg width="300" height="120" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for AI neural network effect -->
+    <linearGradient id="aiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7C3AED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for document elements -->
+    <linearGradient id="docGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background circle for AI brain/neural network -->
+  <circle cx="50" cy="60" r="35" fill="url(#aiGradient)" opacity="0.1"/>
+  
+  <!-- AI Neural Network Nodes -->
+  <circle cx="35" cy="45" r="3" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="50" cy="35" r="3" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="65" cy="45" r="3" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="35" cy="60" r="4" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="65" cy="60" r="4" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="35" cy="75" r="3" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="50" cy="85" r="3" fill="url(#aiGradient)" filter="url(#glow)"/>
+  <circle cx="65" cy="75" r="3" fill="url(#aiGradient)" filter="url(#glow)"/>
+  
+  <!-- Neural Network Connections -->
+  <path d="M35 45 L50 35 L65 45 M35 45 L35 60 M65 45 L65 60 M35 60 L50 85 M65 60 L50 85 M35 75 L50 85 L65 75" 
+        stroke="url(#aiGradient)" stroke-width="1.5" fill="none" opacity="0.6"/>
+  
+  <!-- Document transformation arrow -->
+  <path d="M85 55 Q95 50 105 55 L105 65 Q95 70 85 65 Z" fill="url(#docGradient)" opacity="0.8"/>
+  <polygon points="102,60 112,55 112,65" fill="url(#docGradient)"/>
+  
+  <!-- Input document (left side) -->
+  <rect x="75" y="40" width="12" height="16" rx="1" fill="#6B7280" opacity="0.7"/>
+  <rect x="77" y="43" width="8" height="1" fill="#9CA3AF"/>
+  <rect x="77" y="46" width="6" height="1" fill="#9CA3AF"/>
+  <rect x="77" y="49" width="8" height="1" fill="#9CA3AF"/>
+  <rect x="77" y="52" width="5" height="1" fill="#9CA3AF"/>
+  
+  <!-- Output document (right side) -->
+  <rect x="115" y="40" width="12" height="16" rx="1" fill="url(#docGradient)" opacity="0.9"/>
+  <rect x="117" y="43" width="8" height="1" fill="white" opacity="0.8"/>
+  <rect x="117" y="46" width="6" height="1" fill="white" opacity="0.8"/>
+  <rect x="117" y="49" width="8" height="1" fill="white" opacity="0.8"/>
+  <rect x="117" y="52" width="5" height="1" fill="white" opacity="0.8"/>
+  
+  <!-- Transformation particles -->
+  <circle cx="90" cy="45" r="1.5" fill="url(#aiGradient)" opacity="0.8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="95" cy="52" r="1" fill="url(#docGradient)" opacity="0.6">
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="98" cy="48" r="1.2" fill="url(#aiGradient)" opacity="0.7">
+    <animate attributeName="opacity" values="0.4;0.9;0.4" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- LOVO Text -->
+  <text x="150" y="75" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="url(#aiGradient)">LOVO</text>
+  
+  <!-- Tagline -->
+  <text x="150" y="95" font-family="Arial, sans-serif" font-size="12" fill="#6B7280" opacity="0.8">AI Document Transformer</text>
+  
+  <!-- Subtle tech pattern background -->
+  <defs>
+    <pattern id="techPattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="none"/>
+      <circle cx="10" cy="10" r="0.5" fill="url(#aiGradient)" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="300" height="120" fill="url(#techPattern)"/>
+</svg> 

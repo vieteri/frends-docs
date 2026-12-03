@@ -1,0 +1,152 @@
+{
+  "version": 3,
+  "name": "Tilausten siirto ERP-järjestelmästä CRM-järjestelmään",
+  "description": "Hakee avoimet tilaukset ERP-järjestelmän tietokannasta, muuntaa ne CRM-rajapinnan muotoon ja lähettää ne. Virhetilanteessa lähetetään ilmoitus.",
+  "bpmn": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<bpmn:definitions xmlns:bpmn=\"http://www.omg.org/spec/BPMN/20100524/MODEL\" id=\"Definitions_1\">\n  <bpmn:process id=\"Process_1\" isExecutable=\"true\">\n    <bpmn:startEvent id=\"StartEvent_1\" name=\"Start\" />\n    <bpmn:task id=\"Task_1\" name=\"Hae avoimet tilaukset\" />\n    <bpmn:sequenceFlow id=\"Flow_1\" sourceRef=\"StartEvent_1\" targetRef=\"Task_1\" />\n  </bpmn:process>\n</bpmn:definitions>",
+  "elementParameters": [
+    {
+      "id": "StartEvent_1",
+      "type": "Start",
+      "name": "Start",
+      "selectedTypeId": "HttpTrigger",
+      "description": "",
+      "parameters": {
+        "Method": "POST",
+        "Path": "/orders/sync",
+        "RequireAuthentication": true,
+        "ApiKey": "#env.CRM.ApiKey"
+      }
+    },
+    {
+      "id": "Expression_1",
+      "type": "Expression",
+      "name": "Muodosta token",
+      "selectedTypeId": "Expression",
+      "description": "",
+      "parameters": {
+        "variableName": "authToken",
+        "expression": "Tokens.Create(\"#env.CRM.ClientSecret\")"
+      },
+      "promoteResultAs": "authToken"
+    },
+    {
+      "id": "Expression_2",
+      "type": "Expression",
+      "name": "Hae asiakastunnus",
+      "selectedTypeId": "Expression",
+      "description": "",
+      "parameters": {
+        "variableName": "customerId",
+        "expression": "row.CustomerId"
+      },
+      "promoteResultAs": "customerId"
+    },
+    {
+      "id": "Task_1",
+      "type": "Task",
+      "name": "Hae avoimet tilaukset",
+      "selectedTypeId": "Frends.Sql.ExecuteQuery",
+      "description": "",
+      "parameters": {
+        "ConnectionString": "#env.ERP.ConnectionString",
+        "Query": "SELECT OrderId, CustomerId, Status FROM Orders WHERE Status = 'OPEN'",
+        "Timeout": 30
+      },
+      "promoteResultAs": "openOrders"
+    },
+    {
+      "id": "Decision_1",
+      "type": "Decision",
+      "name": "Onko tilauksia?",
+      "selectedTypeId": "Decision",
+      "description": "",
+      "parameters": {
+        "Expression": "openOrders.Count > 0"
+      },
+      "promoteResultAs": "hasOrders"
+    },
+    {
+      "id": "Expression_3",
+      "type": "Expression",
+      "name": "Muunna tilaukset",
+      "selectedTypeId": "Expression",
+      "description": "",
+      "parameters": {
+        "expression": "openOrders.Select(o => new { o.OrderId, o.CustomerId })"
+      },
+      "promoteResultAs": "orderPayload"
+    },
+    {
+      "id": "Expression_4",
+      "type": "Expression",
+      "name": "Tallenna vastaus",
+      "selectedTypeId": "Expression",
+      "description": "",
+      "parameters": {
+        "variableName": "responseData",
+        "expression": "crmResult.Body"
+      },
+      "promoteResultAs": "responseData"
+    },
+    {
+      "id": "Task_2",
+      "type": "Task",
+      "name": "Lähetä tilaukset CRM:ään",
+      "selectedTypeId": "Frends.HTTP.HttpRequest",
+      "description": "",
+      "parameters": {
+        "Url": "https://#env.CRM.Host/api/v2/orders",
+        "Method": "POST",
+        "Headers": [
+          { "Key": "Authorization", "Value": "Bearer #env.CRM.ApiKey" },
+          { "Key": "X-Client-Id", "Value": "#env.CRM.ClientId" }
+        ],
+        "Body": {
+          "Orders": "#orderPayload",
+          "Options": {
+            "Retries": 3,
+            "Endpoint": "#env.CRM.Host"
+          }
+        },
+        "Timeout": 60000,
+        "Proxy": null
+      },
+      "promoteResultAs": "crmResult"
+    },
+    {
+      "id": "CallActivity_1",
+      "type": "CallActivity",
+      "name": "Kirjaa lokiin",
+      "selectedTypeId": "Frends.Process.CallProcess",
+      "description": "",
+      "parameters": {
+        "ProcessName": "Yleinen lokitus",
+        "Input": {
+          "Level": "#env.Logging.Level",
+          "Message": "Tilaukset lähetetty"
+        }
+      },
+      "promoteResultAs": "logResult"
+    },
+    {
+      "id": "Task_3",
+      "type": "Task",
+      "name": "Ilmoita virheestä",
+      "selectedTypeId": "Frends.Email.SendEmail",
+      "description": "",
+      "parameters": {
+        "Recipient": "#env.Notify.Recipient",
+        "Subject": "Tilaussiirto epäonnistui",
+        "ApiKey": "#env.CRM.ApiKey"
+      },
+      "promoteResultAs": ""
+    },
+    {
+      "id": "EndEvent_1",
+      "type": "End",
+      "name": "Valmis",
+      "selectedTypeId": "",
+      "description": ""
+    }
+  ]
+}

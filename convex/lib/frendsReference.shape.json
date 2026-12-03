@@ -1,0 +1,280 @@
+{
+  "processCount": 5,
+  "bundle": {
+    "LinkedSubProcess": [
+      "object"
+    ],
+    "LinkedTasks": [
+      "object"
+    ],
+    "Processes": [
+      "array"
+    ],
+    "Version": [
+      "string"
+    ]
+  },
+  "process": {
+    "AssemblyName": [
+      "string"
+    ],
+    "Bpmn": [
+      "string"
+    ],
+    "Description": [
+      "string"
+    ],
+    "ElementParameters": [
+      "string"
+    ],
+    "FrendsVersion": [
+      "string"
+    ],
+    "GraphJson": [
+      "string"
+    ],
+    "IsForMonitoringRule": [
+      "boolean"
+    ],
+    "IsSubprocess": [
+      "boolean"
+    ],
+    "MajorVersion": [
+      "number"
+    ],
+    "ManualTriggerJson": [
+      "string"
+    ],
+    "MinorVersion": [
+      "number"
+    ],
+    "Modified": [
+      "string"
+    ],
+    "Modifier": [
+      "string"
+    ],
+    "Name": [
+      "string"
+    ],
+    "PackageId": [
+      "string"
+    ],
+    "PackageVersion": [
+      "string"
+    ],
+    "ProcessExecutionVersion": [
+      "string"
+    ],
+    "PromotedResultVariablesJson": [
+      "string"
+    ],
+    "RequiredEnvironmentVariables": [
+      "array"
+    ],
+    "TagString": [
+      "null"
+    ],
+    "Tags": [
+      "array"
+    ],
+    "TargetFramework": [
+      "string"
+    ],
+    "TriggersJson": [
+      "string"
+    ],
+    "UniqueIdentifier": [
+      "string"
+    ],
+    "UsedSubprocessesJson": [
+      "string"
+    ],
+    "UsedTasksJson": [
+      "string"
+    ],
+    "Version": [
+      "number"
+    ]
+  },
+  "element": {
+    "Description": [
+      "null",
+      "string"
+    ],
+    "Id": [
+      "string"
+    ],
+    "IsDefault": [
+      "boolean",
+      "null"
+    ],
+    "MaxRetryCount": [
+      "null"
+    ],
+    "Name": [
+      "null",
+      "string"
+    ],
+    "Parameters": [
+      "object"
+    ],
+    "PromoteResultAs": [
+      "null",
+      "string"
+    ],
+    "SelectedTypeId": [
+      "null",
+      "string"
+    ],
+    "ShouldNotLogResult": [
+      "null"
+    ],
+    "ShouldRetry": [
+      "boolean",
+      "null"
+    ],
+    "Type": [
+      "number"
+    ]
+  },
+  "linkedTask": {
+    "FrameworkIdentifier": [
+      "string"
+    ],
+    "Id": [
+      "string"
+    ],
+    "Name": [
+      "string"
+    ],
+    "PackageId": [
+      "string"
+    ],
+    "PackageVersion": [
+      "string"
+    ]
+  },
+  "linkedSubprocess": {
+    "ManualTriggersJson": [
+      "string"
+    ],
+    "SubProcessGuid": [
+      "string"
+    ],
+    "SubProcessName": [
+      "string"
+    ]
+  },
+  "trigger": {
+    "$type": [
+      "string"
+    ],
+    "config": [
+      "object"
+    ],
+    "id": [
+      "string"
+    ],
+    "name": [
+      "string"
+    ],
+    "shouldNotLogParameters": [
+      "null"
+    ]
+  },
+  "parameterModes": [
+    "csharp",
+    "integer",
+    "json",
+    "select",
+    "text",
+    "toggle"
+  ],
+  "elementTypes": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    19
+  ],
+  "httpApiTriggerConfig": {
+    "allowedOrigins": [
+      "string"
+    ],
+    "allowedSchemes": [
+      "string"
+    ],
+    "auth": [
+      "string"
+    ],
+    "basePath": [
+      "string"
+    ],
+    "corsEnabled": [
+      "boolean"
+    ],
+    "httpMethod": [
+      "string"
+    ],
+    "isPrivate": [
+      "boolean"
+    ],
+    "oAuth2Options": [
+      "null"
+    ],
+    "openApiDocument": [
+      "string"
+    ],
+    "references": [
+      "array"
+    ],
+    "routeTemplate": [
+      "string"
+    ]
+  },
+  "httpResult": {
+    "httpBytes": [
+      "object"
+    ],
+    "httpContent": [
+      "object"
+    ],
+    "httpContentEncoding": [
+      "object"
+    ],
+    "httpContentType": [
+      "object"
+    ],
+    "httpHeaders": [
+      "array"
+    ],
+    "httpStatusCode": [
+      "object"
+    ]
+  },
+  "expression": {
+    "returnType": [
+      "string"
+    ],
+    "shouldAssignVariable": [
+      "object"
+    ],
+    "useStatementMode": [
+      "object"
+    ],
+    "variableExpression": [
+      "object"
+    ],
+    "variableName": [
+      "string"
+    ]
+  }
+}
